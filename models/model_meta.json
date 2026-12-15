@@ -1,0 +1,41 @@
+{
+  "features": [
+    "recency_days",
+    "frequency",
+    "monetary",
+    "avg_order_value",
+    "tenure_days",
+    "orders_last_90d",
+    "spend_last_90d",
+    "orders_last_30d",
+    "spend_prev_90d",
+    "spend_trend",
+    "avg_gap_days",
+    "overdue_ratio",
+    "avg_items_per_order",
+    "return_rate"
+  ],
+  "rfm_cols": [
+    "recency_days",
+    "frequency",
+    "monetary"
+  ],
+  "final_model": "Logistic Regression (tuned)",
+  "threshold": 0.4,
+  "segment_names": {
+    "0": "Lost / inactive",
+    "1": "Champions",
+    "2": "New & promising",
+    "3": "Lapsing regulars"
+  },
+  "analysis_date": "2011-12-10",
+  "test_metrics": {
+    "accuracy": 0.7573021131127952,
+    "precision": 0.6956561416316847,
+    "recall": 0.6192274887291337,
+    "f1": 0.6552205771751509,
+    "roc_auc": 0.809748658792383,
+    "pr_auc": 0.7457187020098431,
+    "brier": 0.16731218247737126
+  }
+}

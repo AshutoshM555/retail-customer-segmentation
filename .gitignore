@@ -1,0 +1,8 @@
+data/raw_online_retail_II.csv
+data/model_snapshots.csv
+*.xlsx
+online+retail+ii/
+.ipynb_checkpoints/
+__pycache__/
+.virtual_documents/
+Topic Customer Segmentation.txt

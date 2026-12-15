@@ -6,7 +6,7 @@ Final capstone project, Leapfrog Data Science program.
 
 ## Highlights
 
-- **Time-aware validation.** Features use only orders before a cutoff date, and the model is tested on a later period it never saw, so there is no data leakage.
+- **Time-aware validation.** Features use only orders before a cutoff date, and the model is tested on a later period it never saw, to avoid data leakage.
 - **Final model:** Logistic Regression (tuned), ROC-AUC 0.810 on the held-out period.
 - **Business value:** the top 20% of customers by score contain 43% of the repeat buyers (2.2x better than random).
 - **Four customer segments** with very different repeat chances, from 71% (Champions) to 13% (Lost / inactive).
